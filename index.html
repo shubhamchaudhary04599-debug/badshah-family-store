@@ -3,81 +3,296 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Badshah Family Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Badshah Family Store - Family fashion destination in Nala Sopara, Maharashtra.">
+<title>Badshah Family Store | Fashion for Everyone</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#f6f3ec;color:#191916}
-header{background:#191916;color:white;padding:22px;text-align:center}
-header h2{font-family:Georgia;margin:0}
-nav{padding:18px;text-align:center;background:#fff}
-nav a{margin:10px;color:#222;text-decoration:none;font-weight:bold}
-.hero{padding:90px 20px;text-align:center;background:#e6dfd2}
-.hero h1{font:48px Georgia;margin:15px}
-.hero p{line-height:1.7}
-.btn{display:inline-block;background:#191916;color:white;padding:14px 22px;text-decoration:none;margin:8px;border-radius:3px}
-section{padding:55px 7%;text-align:center}
-h2{font:34px Georgia}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
-.item{background:#e9e2d6;padding:35px 10px;font:22px Georgia}
-.about{background:#e9e2d6}
-.contact{background:#191916;color:white}
-.contact p{line-height:1.8}
-footer{background:#111;color:#ddd;text-align:center;padding:25px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#f7f4ed;
+color:#191916;
+}
+header{
+background:#171714;
+color:white;
+padding:23px 15px;
+text-align:center;
+}
+header h1{
+font-family:Georgia,serif;
+letter-spacing:2px;
+font-size:27px;
+}
+header p{
+font-size:11px;
+letter-spacing:4px;
+margin-top:8px;
+color:#d6c5a8;
+}
+nav{
+background:white;
+padding:17px 10px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 2px 8px #0001;
+}
+nav a{
+text-decoration:none;
+color:#222;
+font-size:13px;
+font-weight:bold;
+margin:0 12px;
+}
+.hero{
+min-height:450px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(#0007,#0007),
+url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600') center/cover;
+color:white;
+}
+.hero h2{
+font-family:Georgia,serif;
+font-size:clamp(40px,7vw,68px);
+margin:15px 0;
+}
+.hero p{line-height:1.8}
+.btn{
+display:inline-block;
+background:#b59a72;
+color:#171714;
+padding:14px 23px;
+text-decoration:none;
+margin:15px 5px;
+font-weight:bold;
+font-size:13px;
+border-radius:3px;
+}
+.btn:hover{background:#d7c5a7}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{
+font:38px Georgia,serif;
+margin-bottom:12px;
+}
+.heading p{color:#777;line-height:1.7}
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px;
+}
+.item{
+background:white;
+text-align:center;
+overflow:hidden;
+padding-bottom:18px;
+border-radius:5px;
+box-shadow:0 3px 15px #00000010;
+}
+.item img{
+width:100%;
+height:230px;
+object-fit:cover;
+display:block;
+transition:transform .4s;
+}
+.item:hover img{transform:scale(1.05)}
+.item h3{
+font:21px Georgia,serif;
+margin:17px 5px 8px;
+}
+.item a{
+color:#806641;
+font-size:12px;
+font-weight:bold;
+text-decoration:none;
+}
+.about{
+background:#e8dfd0;
+text-align:center;
+}
+.about p{
+max-width:700px;
+margin:15px auto;
+line-height:1.9;
+color:#555;
+}
+.contact{
+background:#191916;
+color:white;
+text-align:center;
+}
+.contact p{
+line-height:2;
+margin:12px auto;
+max-width:650px;
+color:#ddd;
+}
+.contact h2{font:38px Georgia,serif}
+footer{
+background:#10100e;
+color:#aaa;
+text-align:center;
+padding:25px;
+font-size:12px;
+}
+.whatsapp{
+position:fixed;
+right:15px;
+bottom:18px;
+background:#168c50;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+z-index:20;
+box-shadow:0 3px 15px #0004;
+}
+@media(max-width:800px){
+.grid{grid-template-columns:repeat(2,1fr)}
+section{padding:50px 5%}
+.item img{height:190px}
+}
+@media(max-width:400px){
+nav a{margin:0 5px;font-size:11px}
+.item img{height:155px}
+.heading h2{font-size:30px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h2>BADSHAH FAMILY STORE</h2>
+<h1>BADSHAH FAMILY STORE</h1>
 <p>STYLE · QUALITY · VALUE</p>
 </header>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#collections">Collections</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#collections">COLLECTIONS</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
 </nav>
+
 <div class="hero" id="home">
+<div>
 <p>YOUR FAMILY FASHION DESTINATION</p>
-<h1>Style for Every Story.</h1>
-<p>Discover everyday fashion and family favourites at Badshah Family Store.</p>
-<a class="btn" href="#collections">Explore Collections</a>
-<a class="btn" href="https://wa.me/918484085253">WhatsApp Us</a>
+<h2>Style For Everyone.</h2>
+<p>Discover fashion, quality and style for the whole family.</p>
+<a class="btn" href="#collections">EXPLORE COLLECTION</a>
+<a class="btn" href="https://wa.me/918484085253">WHATSAPP US</a>
 </div>
+</div>
+
 <section id="collections">
+<div class="heading">
 <h2>Our Collections</h2>
-<p>Fashion for the whole family.</p>
-<div class="grid">
-<div class="item">Men's Wear</div>
-<div class="item">Women's Wear</div>
-<div class="item">Kids Wear</div>
-<div class="item">Shirts & T-Shirts</div>
-<div class="item">Denim Jeans</div>
-<div class="item">Cargo Pants</div>
-<div class="item">Pathani Suits</div>
-<div class="item">Accessories</div>
+<p>Explore fashion for every member of your family.</p>
 </div>
+
+<div class="grid">
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Men's Wear">
+<h3>Men's Wear</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20mens%20wear">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Women's Wear">
+<h3>Women's Wear</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20womens%20wear">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600" alt="Kids Wear">
+<h3>Kids Wear</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20kids%20wear">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-Shirts">
+<h3>T-Shirts</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20tshirts">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Jeans">
+<h3>Denim Jeans</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20jeans">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Cargo Pants">
+<h3>Cargo Pants</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20cargo%20pants">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600" alt="Traditional Clothing">
+<h3>Pathani Suits</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20pathani%20suits">ENQUIRE NOW →</a>
+</div>
+
+<div class="item">
+<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600" alt="Accessories">
+<h3>Accessories</h3>
+<a href="https://wa.me/918484085253?text=I%20want%20to%20know%20about%20accessories">ENQUIRE NOW →</a>
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:25px;color:#777;font-size:12px">
+Images are illustrative. Actual store products and availability may vary.
+</p>
 </section>
+
 <section class="about" id="about">
-<h2>About Us</h2>
-<p>Welcome to Badshah Family Store. Established in 2002, we bring fashion choices for the whole family.</p>
-<p>Discover quality clothing, different styles and affordable fashion at our store.</p>
-<h3>4.7 ★ Google Rating · 751 Reviews</h3>
+<div class="heading">
+<h2>About Our Store</h2>
+</div>
+<p>
+Welcome to Badshah Family Store. Established in 2002,
+we bring fashion choices for the whole family.
+Explore different styles and clothing collections
+at our store in Nala Sopara, Maharashtra.
+</p>
+<h3 style="margin-top:20px">ESTABLISHED 2002</h3>
 </section>
-<section id="contact" class="contact">
+
+<section class="contact" id="contact">
 <h2>Visit Our Store</h2>
-<p>Phone / WhatsApp: 084840 85253</p>
-<p>Shop No. 3, 4 & 5, Bohra Masjid, Achole Road, Moregaon Talao, Nalasopara East, Vasai-Virar, Maharashtra, India.</p>
-<a class="btn" href="https://wa.me/918484085253">Message on WhatsApp</a>
-<a class="btn" href="tel:+918484085253">Call Now</a>
-<br><br>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Badshah+Family+Store+Nalasopara+East">Get Directions</a>
+<p><strong>Phone / WhatsApp:</strong> 084840 85253</p>
+<p>
+Shop No. 3, 4 & 5, Bohra Masjid, Achole Road,
+Moregaon Talao, Nalasopara East,
+Vasai-Virar, Maharashtra, India.
+</p>
+<a class="btn" href="https://wa.me/918484085253">MESSAGE ON WHATSAPP</a>
+<a class="btn" href="tel:+918484085253">CALL NOW</a>
+<br>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Badshah+Family+Store+Nalasopara+East">
+GET DIRECTIONS
+</a>
 </section>
+
 <footer>
-<p>BADSHAH FAMILY STORE</p>
-<p>Fashion for Everyone · Since 2002</p>
+<h3>BADSHAH FAMILY STORE</h3>
+<p>Fashion For Everyone · Since 2002</p>
 <p>© 2026 Badshah Family Store</p>
 </footer>
+
+<a class="whatsapp" href="https://wa.me/918484085253">WhatsApp</a>
+
 </body>
 </html>
